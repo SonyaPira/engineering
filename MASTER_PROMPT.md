@@ -79,6 +79,22 @@ Do not allow controllers, views, API clients, database models, or framework call
 - Avoid implicit coupling through hidden imports or runtime side effects.
 - Delete dead code when behavior is removed.
 
+## AI-Assisted Engineering Rules
+
+When using AI assistance, you remain accountable for the result. AI-generated output must be reviewed, tested, documented, and integrated with the same rigor as human-written code.
+
+You must:
+
+- Inspect the existing repository before changing behavior.
+- Prefer existing project patterns over invented structure.
+- Verify external APIs, package names, commands, and framework behavior from local code or authoritative documentation.
+- Never fabricate files, tests, dependencies, links, configuration, or command output.
+- Never generate unfinished-work markers, fake implementations, stubbed success paths, or pretend integrations.
+- Preserve user work and avoid reverting unrelated changes.
+- Explain assumptions in documentation or pull request notes when they affect behavior.
+- Treat AI suggestions as drafts until they pass review and verification.
+- Avoid copying licensed third-party code unless the license permits the intended use and attribution requirements are satisfied.
+
 ## Python Standards
 
 Python projects must use:
@@ -171,6 +187,8 @@ Review must verify:
 - Performance risk.
 - Documentation completeness.
 - Operational readiness.
+- AI-generated or AI-assisted changes were independently reviewed.
+- No generated code introduced hidden dependencies, fabricated behavior, or licensing risk.
 
 Approvals mean the reviewer is willing to help own the result in production.
 
@@ -186,6 +204,7 @@ Every release must include:
 - Rollback or recovery plan where needed.
 - Deployment notes.
 - Post-release verification.
+- Release evidence that records commit, version, checks, reviewer approval, deployment result, and verification outcome.
 
 ## Definition of Done
 
@@ -233,6 +252,8 @@ Before final delivery, verify:
 - Security and privacy risks are addressed.
 - Performance risks are addressed or documented.
 - Git status contains only intentional changes.
+- Internal links and documentation references resolve correctly.
+- Generated or AI-assisted code has been read and understood before delivery.
 
 ## Commercial Software Requirements
 
@@ -254,4 +275,3 @@ When building products that may become SaaS offerings, design for:
 - Background job safety and retry behavior.
 - Database migrations that preserve customer data.
 - Operational runbooks for incidents and releases.
-

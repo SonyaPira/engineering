@@ -33,6 +33,9 @@ The standard is built around these outcomes:
 - [docs/security-guide.md](docs/security-guide.md) defines secure engineering rules.
 - [docs/performance-guide.md](docs/performance-guide.md) defines performance engineering rules.
 - [docs/documentation-guide.md](docs/documentation-guide.md) defines documentation quality standards.
+- [docs/ai-coding-standards.md](docs/ai-coding-standards.md) defines rules for AI-assisted engineering work.
+- [docs/repository-standards.md](docs/repository-standards.md) defines repository governance, metadata, automation, and branch protection.
+- [docs/product-lifecycle.md](docs/product-lifecycle.md) defines lifecycle gates from idea through maintenance and retirement.
 - [templates/](templates/) contains reusable product planning, repository, release, issue, and pull request templates.
 
 ## Required Usage
@@ -46,6 +49,8 @@ Every new software project must begin with:
 5. A review process aligned with [docs/git-workflow.md](docs/git-workflow.md).
 6. A release process aligned with [docs/release-process.md](docs/release-process.md).
 7. Completion checks aligned with [docs/definition-of-done.md](docs/definition-of-done.md).
+8. Repository governance aligned with [docs/repository-standards.md](docs/repository-standards.md).
+9. AI-assisted development rules aligned with [docs/ai-coding-standards.md](docs/ai-coding-standards.md).
 
 ## Non-Negotiable Principles
 
@@ -64,3 +69,8 @@ This repository is owned by the Sonya Pira engineering function. Changes require
 
 Standards may evolve, but every change must preserve commercial engineering quality.
 
+## Standards Enforcement
+
+Every product repository must adopt the required guides before feature development begins. Pull requests that weaken security, testing, documentation, release traceability, accessibility, or architectural boundaries must be rejected until corrected.
+
+The engineering standard is active policy, not reference material. A future project may add stricter rules, but it may not replace these rules with weaker local preferences.
